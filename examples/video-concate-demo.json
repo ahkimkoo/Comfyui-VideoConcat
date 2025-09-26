@@ -1,0 +1,1063 @@
+{
+  "id": "761ccb92-65fe-4d76-bc13-f263fe607797",
+  "revision": 0,
+  "last_node_id": 39,
+  "last_link_id": 62,
+  "nodes": [
+    {
+      "id": 11,
+      "type": "VHS_VideoInfo",
+      "pos": [
+        16.838682174682617,
+        1745.921142578125
+      ],
+      "size": [
+        224.12109375,
+        209.9685516357422
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "video_info",
+          "type": "VHS_VIDEOINFO",
+          "link": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "source_fps🟨",
+          "type": "FLOAT",
+          "links": null
+        },
+        {
+          "name": "source_frame_count🟨",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "source_duration🟨",
+          "type": "FLOAT",
+          "links": null
+        },
+        {
+          "name": "source_width🟨",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "source_height🟨",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "loaded_fps🟦",
+          "type": "FLOAT",
+          "links": [
+            5
+          ]
+        },
+        {
+          "name": "loaded_frame_count🟦",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "loaded_duration🟦",
+          "type": "FLOAT",
+          "links": null
+        },
+        {
+          "name": "loaded_width🟦",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "loaded_height🟦",
+          "type": "INT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "1.7.5",
+        "Node name for S&R": "VHS_VideoInfo"
+      },
+      "widgets_values": {}
+    },
+    {
+      "id": 9,
+      "type": "VHS_LoadVideo",
+      "pos": [
+        -343.16131591796875,
+        1567.459228515625
+      ],
+      "size": [
+        252.056640625,
+        736.1005859375
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "meta_batch",
+          "shape": 7,
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            2
+          ]
+        },
+        {
+          "name": "frame_count",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "links": [
+            3
+          ]
+        },
+        {
+          "name": "video_info",
+          "type": "VHS_VIDEOINFO",
+          "links": [
+            4
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "1.7.5",
+        "Node name for S&R": "VHS_LoadVideo"
+      },
+      "widgets_values": {
+        "video": "20250910_060748_18gn4o5e.mp4",
+        "force_rate": 0,
+        "custom_width": 0,
+        "custom_height": 0,
+        "frame_load_cap": 0,
+        "skip_first_frames": 0,
+        "select_every_nth": 1,
+        "format": "AnimateDiff",
+        "choose video to upload": "image",
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "20250910_060748_18gn4o5e.mp4",
+            "type": "input",
+            "format": "video/mp4",
+            "force_rate": 0,
+            "custom_width": 0,
+            "custom_height": 0,
+            "frame_load_cap": 0,
+            "skip_first_frames": 0,
+            "select_every_nth": 1
+          }
+        }
+      }
+    },
+    {
+      "id": 12,
+      "type": "VHS_SelectFilename",
+      "pos": [
+        855.6530151367188,
+        1728.77685546875
+      ],
+      "size": [
+        224.2685546875,
+        58
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "filenames",
+          "type": "VHS_FILENAMES",
+          "link": 6
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filename",
+          "type": "STRING",
+          "links": [
+            7
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "1.7.5",
+        "Node name for S&R": "VHS_SelectFilename"
+      },
+      "widgets_values": {
+        "index": -1
+      }
+    },
+    {
+      "id": 21,
+      "type": "VHS_SelectFilename",
+      "pos": [
+        1224.117919921875,
+        3074.11767578125
+      ],
+      "size": [
+        224.2685546875,
+        58
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "filenames",
+          "type": "VHS_FILENAMES",
+          "link": 21
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filename",
+          "type": "STRING",
+          "links": [
+            24
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "1.7.5",
+        "Node name for S&R": "VHS_SelectFilename"
+      },
+      "widgets_values": {
+        "index": -1
+      }
+    },
+    {
+      "id": 10,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        385.5453796386719,
+        1402.135986328125
+      ],
+      "size": [
+        340.5226745605469,
+        917.818115234375
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 2
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 3
+        },
+        {
+          "name": "meta_batch",
+          "shape": 7,
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": null
+        },
+        {
+          "name": "frame_rate",
+          "type": "FLOAT",
+          "widget": {
+            "name": "frame_rate"
+          },
+          "link": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": [
+            6
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "1.7.5",
+        "Node name for S&R": "VHS_VideoCombine"
+      },
+      "widgets_values": {
+        "frame_rate": 8,
+        "loop_count": 0,
+        "filename_prefix": "AnimateDiff",
+        "format": "video/h264-mp4",
+        "pix_fmt": "yuv420p",
+        "crf": 19,
+        "save_metadata": true,
+        "trim_to_audio": false,
+        "pingpong": false,
+        "save_output": true,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "AnimateDiff_00031.mp4",
+            "subfolder": "",
+            "type": "output",
+            "format": "video/h264-mp4",
+            "frame_rate": 30,
+            "workflow": "AnimateDiff_00031.png",
+            "fullpath": "/Users/cherokee/App/ComfyUI/output/AnimateDiff_00031.mp4"
+          }
+        }
+      }
+    },
+    {
+      "id": 25,
+      "type": "easy showAnything",
+      "pos": [
+        3054.980712890625,
+        2024.0987548828125
+      ],
+      "size": [
+        978.5997924804688,
+        498.0045166015625
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "anything",
+          "shape": 7,
+          "type": "*",
+          "link": 61
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.3",
+        "Node name for S&R": "easy showAnything"
+      },
+      "widgets_values": [
+        "✅ 视频合并完成\n📁 输出路径: /Users/cherokee/App/ComfyUI/output/video_concat/concatenated_video_1758873780.mp4\n📐 分辨率: 576x1024\n🎬 帧率: 30.00 fps\n⏱️ 时长: 84.40 秒\n🎵 音频: 是\n💾 文件大小: 17.17 MB\n🔧 合并方式: transcode_concat\n📊 转码: 是\nℹ️ 处理原因: 视频分辨率不一致, 视频帧率不一致, 部分视频缺少音频轨道"
+      ]
+    },
+    {
+      "id": 24,
+      "type": "easy showAnything",
+      "pos": [
+        3041.994873046875,
+        1459.3668212890625
+      ],
+      "size": [
+        649.020751953125,
+        108.89481353759766
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "anything",
+          "shape": 7,
+          "type": "*",
+          "link": 59
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.3",
+        "Node name for S&R": "easy showAnything"
+      },
+      "widgets_values": [
+        "[true, [\"/Users/cherokee/App/ComfyUI/output/video_concat/concatenated_video_1758873780.mp4\"]]"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "BatchFilename",
+      "pos": [
+        1986.419189453125,
+        2109.23583984375
+      ],
+      "size": [
+        270,
+        58
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "file_list",
+          "shape": 7,
+          "type": "*",
+          "link": 62
+        },
+        {
+          "name": "file",
+          "type": "STRING",
+          "widget": {
+            "name": "file"
+          },
+          "link": 24
+        }
+      ],
+      "outputs": [
+        {
+          "name": "file_list",
+          "type": "*",
+          "links": [
+            58
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "BatchFilename"
+      },
+      "widgets_values": [
+        ""
+      ]
+    },
+    {
+      "id": 39,
+      "type": "VideoConcat",
+      "pos": [
+        2459.8115234375,
+        2083.71240234375
+      ],
+      "size": [
+        270,
+        222
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "file_list",
+          "type": "*",
+          "link": 58
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": [
+            59,
+            60
+          ]
+        },
+        {
+          "name": "video_info",
+          "type": "STRING",
+          "links": [
+            61
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VideoConcat"
+      },
+      "widgets_values": [
+        30,
+        "mp4",
+        "libx264",
+        "aac",
+        "medium",
+        "128k",
+        ""
+      ]
+    },
+    {
+      "id": 4,
+      "type": "BatchFilename",
+      "pos": [
+        1190.57421875,
+        1700.474853515625
+      ],
+      "size": [
+        270,
+        58
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "file_list",
+          "shape": 7,
+          "type": "*",
+          "link": null
+        },
+        {
+          "name": "file",
+          "type": "STRING",
+          "widget": {
+            "name": "file"
+          },
+          "link": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "file_list",
+          "type": "*",
+          "links": [
+            62
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "BatchFilename"
+      },
+      "widgets_values": [
+        ""
+      ]
+    },
+    {
+      "id": 19,
+      "type": "VHS_LoadVideo",
+      "pos": [
+        -350.20196533203125,
+        2549.71484375
+      ],
+      "size": [
+        252.056640625,
+        740.1015625
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "meta_batch",
+          "shape": 7,
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            16
+          ]
+        },
+        {
+          "name": "frame_count",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "links": [
+            17
+          ]
+        },
+        {
+          "name": "video_info",
+          "type": "VHS_VIDEOINFO",
+          "links": [
+            18
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "1.7.5",
+        "Node name for S&R": "VHS_LoadVideo"
+      },
+      "widgets_values": {
+        "video": "dapaoViode_multitalk_00001-audio_qqzvc_1755782797.mp4",
+        "force_rate": 0,
+        "custom_width": 0,
+        "custom_height": 0,
+        "frame_load_cap": 0,
+        "skip_first_frames": 0,
+        "select_every_nth": 1,
+        "format": "AnimateDiff",
+        "choose video to upload": "image",
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "dapaoViode_multitalk_00001-audio_qqzvc_1755782797.mp4",
+            "type": "input",
+            "format": "video/mp4",
+            "force_rate": 0,
+            "custom_width": 0,
+            "custom_height": 0,
+            "frame_load_cap": 0,
+            "skip_first_frames": 0,
+            "select_every_nth": 1
+          }
+        }
+      }
+    },
+    {
+      "id": 18,
+      "type": "VHS_VideoInfo",
+      "pos": [
+        -8.183238983154297,
+        3018.399658203125
+      ],
+      "size": [
+        224.12109375,
+        209.9685516357422
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "video_info",
+          "type": "VHS_VIDEOINFO",
+          "link": 18
+        }
+      ],
+      "outputs": [
+        {
+          "name": "source_fps🟨",
+          "type": "FLOAT",
+          "links": null
+        },
+        {
+          "name": "source_frame_count🟨",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "source_duration🟨",
+          "type": "FLOAT",
+          "links": null
+        },
+        {
+          "name": "source_width🟨",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "source_height🟨",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "loaded_fps🟦",
+          "type": "FLOAT",
+          "links": [
+            19
+          ]
+        },
+        {
+          "name": "loaded_frame_count🟦",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "loaded_duration🟦",
+          "type": "FLOAT",
+          "links": null
+        },
+        {
+          "name": "loaded_width🟦",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "loaded_height🟦",
+          "type": "INT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "1.7.5",
+        "Node name for S&R": "VHS_VideoInfo"
+      },
+      "widgets_values": {}
+    },
+    {
+      "id": 16,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        446.0950622558594,
+        2555.08740234375
+      ],
+      "size": [
+        340.5226745605469,
+        922.7302856445312
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 16
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 17
+        },
+        {
+          "name": "meta_batch",
+          "shape": 7,
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": null
+        },
+        {
+          "name": "frame_rate",
+          "type": "FLOAT",
+          "widget": {
+            "name": "frame_rate"
+          },
+          "link": 19
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": [
+            21
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "1.7.5",
+        "Node name for S&R": "VHS_VideoCombine"
+      },
+      "widgets_values": {
+        "frame_rate": 8,
+        "loop_count": 0,
+        "filename_prefix": "AnimateDiff",
+        "format": "video/h264-mp4",
+        "pix_fmt": "yuv420p",
+        "crf": 19,
+        "save_metadata": true,
+        "trim_to_audio": false,
+        "pingpong": false,
+        "save_output": true,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "AnimateDiff_00032-audio.mp4",
+            "subfolder": "",
+            "type": "output",
+            "format": "video/h264-mp4",
+            "frame_rate": 25,
+            "workflow": "AnimateDiff_00032.png",
+            "fullpath": "/Users/cherokee/App/ComfyUI/output/AnimateDiff_00032-audio.mp4"
+          }
+        }
+      }
+    },
+    {
+      "id": 29,
+      "type": "easy showAnything",
+      "pos": [
+        3855.177978515625,
+        1669.313232421875
+      ],
+      "size": [
+        627.936767578125,
+        188.81639099121094
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "anything",
+          "shape": 7,
+          "type": "*",
+          "link": 33
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.3",
+        "Node name for S&R": "easy showAnything"
+      },
+      "widgets_values": [
+        "https://cck-sh.oss-cn-shanghai.aliyuncs.com/aigc/up/vid/20250926_160308_dqlwkxe6.mp4"
+      ]
+    },
+    {
+      "id": 26,
+      "type": "OSSVideoUploader",
+      "pos": [
+        3222.437744140625,
+        1706.061767578125
+      ],
+      "size": [
+        500.50689697265625,
+        223.092041015625
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "VHS_FILENAMES",
+          "type": "VHS_FILENAMES",
+          "link": 60
+        }
+      ],
+      "outputs": [
+        {
+          "name": "url",
+          "type": "STRING",
+          "links": [
+            33
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "OSSVideoUploader"
+      },
+      "widgets_values": [
+        "oss-cn-shanghai.aliyuncs.com",
+        "cck-sh",
+        "",
+        "",
+        "aigc/up/vid",
+        true,
+        "video.mp4"
+      ]
+    }
+  ],
+  "links": [
+    [
+      2,
+      9,
+      0,
+      10,
+      0,
+      "IMAGE"
+    ],
+    [
+      3,
+      9,
+      2,
+      10,
+      1,
+      "AUDIO"
+    ],
+    [
+      4,
+      9,
+      3,
+      11,
+      0,
+      "VHS_VIDEOINFO"
+    ],
+    [
+      5,
+      11,
+      5,
+      10,
+      4,
+      "FLOAT"
+    ],
+    [
+      6,
+      10,
+      0,
+      12,
+      0,
+      "VHS_FILENAMES"
+    ],
+    [
+      7,
+      12,
+      0,
+      4,
+      1,
+      "STRING"
+    ],
+    [
+      16,
+      19,
+      0,
+      16,
+      0,
+      "IMAGE"
+    ],
+    [
+      17,
+      19,
+      2,
+      16,
+      1,
+      "AUDIO"
+    ],
+    [
+      18,
+      19,
+      3,
+      18,
+      0,
+      "VHS_VIDEOINFO"
+    ],
+    [
+      19,
+      18,
+      5,
+      16,
+      4,
+      "FLOAT"
+    ],
+    [
+      21,
+      16,
+      0,
+      21,
+      0,
+      "VHS_FILENAMES"
+    ],
+    [
+      24,
+      21,
+      0,
+      7,
+      1,
+      "STRING"
+    ],
+    [
+      33,
+      26,
+      0,
+      29,
+      0,
+      "*"
+    ],
+    [
+      58,
+      7,
+      0,
+      39,
+      0,
+      "*"
+    ],
+    [
+      59,
+      39,
+      0,
+      24,
+      0,
+      "*"
+    ],
+    [
+      60,
+      39,
+      0,
+      26,
+      0,
+      "VHS_FILENAMES"
+    ],
+    [
+      61,
+      39,
+      1,
+      25,
+      0,
+      "*"
+    ],
+    [
+      62,
+      4,
+      0,
+      7,
+      0,
+      "*"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.8769226950000099,
+      "offset": [
+        -2669.588920666857,
+        -1393.1235108095452
+      ]
+    },
+    "frontendVersion": "1.23.4",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}

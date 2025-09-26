@@ -1,0 +1,7 @@
+tests/
+__pycache__/
+test_*
+.qoder/
+logs/
+debug*
+output/

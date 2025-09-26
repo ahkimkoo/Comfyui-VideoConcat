@@ -1,0 +1,177 @@
+/* VideoConcat 节点视频预览样式 */
+
+.video-concat-preview {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #1e1e1e;
+    border: 1px solid #444;
+    border-radius: 6px;
+    overflow: hidden;
+    margin: 8px 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    transition: all 0.2s ease;
+}
+
+.video-concat-preview:hover {
+    border-color: #555;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.video-concat-preview video {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    display: block;
+    background: #000;
+    border-radius: 4px 4px 0 0;
+}
+
+.video-concat-preview video:focus {
+    outline: 2px solid #0078d4;
+    outline-offset: 2px;
+}
+
+.video-concat-preview .controls-container {
+    padding: 8px 12px;
+    background: linear-gradient(135deg, #2a2a2a, #252525);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: #e0e0e0;
+    border-top: 1px solid #333;
+}
+
+.video-concat-preview .filename {
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    margin-right: 12px;
+    color: #e0e0e0;
+    font-weight: 500;
+}
+
+.video-concat-preview .buttons-container {
+    display: flex;
+    gap: 6px;
+}
+
+.video-concat-preview button {
+    padding: 4px 10px;
+    background: linear-gradient(135deg, #4a4a4a, #3a3a3a);
+    border: 1px solid #666;
+    border-radius: 4px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 500;
+    transition: all 0.15s ease;
+    outline: none;
+    min-width: 50px;
+}
+
+.video-concat-preview button:hover {
+    background: linear-gradient(135deg, #5a5a5a, #4a4a4a);
+    border-color: #777;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.video-concat-preview button:active {
+    transform: translateY(0);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.video-concat-preview button:focus {
+    border-color: #0078d4;
+    box-shadow: 0 0 0 2px rgba(0, 120, 212, 0.3);
+}
+
+.video-concat-preview .btn-open {
+    background: linear-gradient(135deg, #0078d4, #106ebe);
+    border-color: #0078d4;
+}
+
+.video-concat-preview .btn-open:hover {
+    background: linear-gradient(135deg, #1084d8, #1974c2);
+    border-color: #1084d8;
+}
+
+.video-concat-preview .btn-save {
+    background: linear-gradient(135deg, #107c10, #0e6e0e);
+    border-color: #107c10;
+}
+
+.video-concat-preview .btn-save:hover {
+    background: linear-gradient(135deg, #138a13, #0f7a0f);
+    border-color: #138a13;
+}
+
+.video-concat-preview .btn-hide {
+    background: linear-gradient(135deg, #d83b01, #c23201);
+    border-color: #d83b01;
+}
+
+.video-concat-preview .btn-hide:hover {
+    background: linear-gradient(135deg, #e04104, #d03601);
+    border-color: #e04104;
+}
+
+.video-concat-preview .error-message {
+    padding: 20px;
+    text-align: center;
+    color: #ff6b6b;
+    font-size: 12px;
+    background: #2a1f1f;
+    border-top: 1px solid #443333;
+}
+
+.video-concat-preview .loading {
+    padding: 20px;
+    text-align: center;
+    color: #888;
+    font-size: 12px;
+    background: #222;
+}
+
+/* 响应式设计 */
+@media (max-width: 400px) {
+    .video-concat-preview .controls-container {
+        flex-direction: column;
+        gap: 8px;
+        align-items: stretch;
+    }
+    
+    .video-concat-preview .filename {
+        margin-right: 0;
+        margin-bottom: 4px;
+        text-align: center;
+    }
+    
+    .video-concat-preview .buttons-container {
+        justify-content: center;
+    }
+}
+
+/* 暗色主题优化 */
+@media (prefers-color-scheme: dark) {
+    .video-concat-preview {
+        background: #1a1a1a;
+        border-color: #404040;
+    }
+    
+    .video-concat-preview .controls-container {
+        background: linear-gradient(135deg, #242424, #1f1f1f);
+        border-top-color: #2a2a2a;
+    }
+}
+
+/* 节点缩放时的适应 */
+.litegraph .video-concat-preview {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.litegraph .video-concat-preview video {
+    max-width: 100%;
+}
